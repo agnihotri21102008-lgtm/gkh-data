@@ -1,2 +1,370 @@
 lgd,district_lgd,state_lgd,name_en,name_hi
-7382,86,8,Ajmer Rural,अजमेर ग्रामीण
+674,100,8,Anupgarh,Anupgarh
+675,100,8,Ganganagar,Ganganagar
+6719,100,8,Gharsana,Gharsana
+676,100,8,Karanpur,Karanpur
+677,100,8,Padampur,Padampur
+678,100,8,Raisinghnagar,Raisinghnagar
+679,100,8,Sadulshahar,Sadulshahar
+680,100,8,Suratgarh,Suratgarh
+6869,100,8,Vijainagar,VIJAINAGAR
+681,101,8,Bhadra,Bhadra
+682,101,8,Hanumangarh,Hanumangarh
+683,101,8,Nohar,Nohar
+6614,101,8,Pilibanga,Pilibanga
+6617,101,8,Rawatsar,Rawatsar
+6615,101,8,Sangaria,Sangaria
+6616,101,8,Tibbi,Tibbi
+684,102,8,Amber,Amber
+7440,102,8,Andhi,Andhi
+685,102,8,Bassi,Bassi
+686,102,8,Chaksu,Chaksu
+687,102,8,Dudu,Dudu
+688,102,8,Govindgarh,Govindgarh
+6820,102,8,Jalsu,Jalsu
+689,102,8,Jamwa Ramgarh,Jamwa Ramgarh
+690,102,8,Jhotwara,Jhotwara
+7442,102,8,Jobner,Jobner
+7448,102,8,Kishangarh Renwal,Kishangarh Renwal
+7445,102,8,Kotkhawda,Kotkhawda
+7447,102,8,Madhorajpura,Madhorajpura
+7443,102,8,Mauzamabad,Mauzamabad
+692,102,8,Phagi,Phagi
+693,102,8,Sambhar,Sambhar
+694,102,8,Sanganer,Sanganer
+695,102,8,Shahpura,Shahpura
+7446,102,8,Tunga,Tunga
+696,102,8,Viratnagar,Viratnagar
+7449,103,8,Bhaniyana,Bhaniyana
+7450,103,8,Fatehgarh,Fatehgarh
+697,103,8,Jaisalmer,Jaisalmer
+7451,103,8,Mohangarh,Mohangarh
+7452,103,8,Nachana,Nachana
+698,103,8,Sam,Sam
+699,103,8,Sankra,Sankra
+700,104,8,Ahore,Ahore
+7453,104,8,Bagoda,Bagoda
+701,104,8,Bhinmal,Bhinmal
+6732,104,8,Chitalwana,Chitalwana
+702,104,8,Jalore,Jalore
+703,104,8,Jaswantpura,Jaswantpura
+704,104,8,Raniwara,Raniwara
+705,104,8,Sanchore,Sanchore
+7454,104,8,Sarnau,Sarnau
+706,104,8,Sayla,Sayla
+6853,105,8,Aklera,Aklera
+707,105,8,Bakani,Bakani
+6845,105,8,Bhawani Mandi,Bhawani Mandi
+708,105,8,Dag,Dag
+709,105,8,Jhalrapatan,Jhalrapatan
+710,105,8,Khanpur,Khanpur
+711,105,8,Manoharthana,Manoharthana
+712,105,8,Pirawa (Sunel),Pirawa (Sunel)
+713,106,8,Alsisar,Alsisar
+714,106,8,Buhana,Buhana
+715,106,8,Chirawa,Chirawa
+716,106,8,Jhunjhunu,Jhunjhunu
+717,106,8,Khetri,Khetri
+7455,106,8,Mandawa,MANDAWA
+718,106,8,Nawalgarh,Nawalgarh
+7456,106,8,Pilani,Pilani
+7457,106,8,Singhana,Singhana
+719,106,8,Surajgarh,Surajgarh
+720,106,8,Udaipurwati,Udaipurwati
+721,107,8,Balesar,Balesar
+6718,107,8,Bawadi,Bawadi
+723,107,8,Bhopalgarh,Bhopalgarh
+724,107,8,Bilara,Bilara
+7459,107,8,Chamu,Chamu
+7460,107,8,Dhawa,Dhawa
+7462,107,8,Keru,KERU
+725,107,8,Luni,Luni
+726,107,8,Mandor,Mandor
+727,107,8,Osian,Osian
+6852,107,8,Peepad Sahar,Peepad Sahar
+6831,107,8,Sekhala,SEKHALA
+729,107,8,Shergarh,Shergarh
+6855,107,8,Tinwari,Tinwari
+730,108,8,Hindaun,Hindaun
+731,108,8,Karauli,Karauli
+7064,108,8,Mandrayal,Mandrayal
+7403,108,8,Masalpur,Masalpur
+732,108,8,Nadauti,Nadauti
+733,108,8,Sapotra,Sapotra
+7405,108,8,Sri Mahaveer Ji,Sri Mahaveer Ji
+734,108,8,Todabhim,Todabhim
+735,109,8,Itawa,Itawa
+736,109,8,Khairabad,Khairabad
+737,109,8,Ladpura,Ladpura
+738,109,8,Sangod,Sangod
+739,109,8,Sultanpur,Sultanpur
+7383,110,8,Bherunda,Bherunda
+740,110,8,Degana,Degana
+742,110,8,Jayal,Jayal
+6857,110,8,Khinvsar,KHINVSAR
+746,110,8,Merta,Merta
+747,110,8,Mundwa,Mundwa
+748,110,8,Nagaur,Nagaur
+750,110,8,Riyan Badi,Riyan Badi
+7512,111,8,Bagari,Bagari
+751,111,8,Bali,Bali
+752,111,8,Desuri,Desuri
+754,111,8,Kharchi(Mar.Jun),Kharchi(Mar.Jun)
+755,111,8,Pali,Pali
+757,111,8,Rani Station,Rani Station
+758,111,8,Rohat,Rohat
+759,111,8,Sojat,Sojat
+760,111,8,Sumerpur,Sumerpur
+761,112,8,Amet,Amet
+762,112,8,Bhim,Bhim
+7463,112,8,Delwada,DELWARA
+763,112,8,Deogarh,Deogarh
+764,112,8,Khamnor,Khamnor
+765,112,8,Kumbhalgarh,Kumbhalgarh
+766,112,8,Railmagra,Railmagra
+767,112,8,Rajsamand,Rajsamand
+768,113,8,Bamanwas,Bamanwas
+769,113,8,Bonli,Bonli
+6824,113,8,Chauth Ka Barwara,Chauth Ka Barwara
+770,113,8,Gangapur City,Gangapur City
+771,113,8,Khandar,Khandar
+7429,113,8,Malarna Doongar,Malarna Doongar
+772,113,8,Sawai Madhopur,Sawai Madhopur
+7469,114,8,Ajeetgarh,Ajeetgarh
+773,114,8,Danta Ramgarh,Danta Ramgarh
+774,114,8,Dhod,Dhod
+775,114,8,Fatehpur,Fatehpur
+776,114,8,Khandela,Khandela
+777,114,8,Lachhmangarh,Lachhmangarh
+7470,114,8,Nechwa,Nechwa
+778,114,8,Neem Ka Thana,Neem Ka Thana
+7471,114,8,Palsana,Palsana
+6856,114,8,Patan,PATAN
+779,114,8,Piprali,Piprali
+780,114,8,Sri Madhopur,Sri Madhopur
+781,115,8,Abu Road,Abu Road
+782,115,8,Pindwara,Pindwara
+783,115,8,Reodar,Reodar
+784,115,8,Sheoganj,Sheoganj
+785,115,8,Sirohi,Sirohi
+786,116,8,Deoli,Deoli
+787,116,8,Malpura,Malpura
+788,116,8,Newai,Newai
+7464,116,8,Peeplu,PEEPLU
+789,116,8,Todaraisingh,Todaraisingh
+790,116,8,Tonk,Tonk
+791,116,8,Uniara,Uniara
+792,117,8,Bargaon,Bargaon
+793,117,8,Bhinder,Bhinder
+7548,117,8,Devla,देवला
+795,117,8,Girwa,Girwa
+796,117,8,Gogunda,Gogunda
+797,117,8,Jhadol,Jhadol
+7552,117,8,Khemli,खेमली
+798,117,8,Kherwara,Kherwara
+799,117,8,Kotra,Kotra
+7114,117,8,Kurabad,Kurabad
+800,117,8,Mavli,Mavli
+7386,117,8,Nayagaon,Nayagaon
+6850,117,8,Phalasiya,PHALASIYA
+6851,117,8,Rishbhdeo,RISHBHDEO
+6849,117,8,Sayra,SAYRA
+7387,117,8,Vallabhnagar,Vallabhnagar
+640,629,8,Arnod,Arnod
+646,629,8,Chhoti Sadri,Chhoti Sadri
+7466,629,8,Dalot,Dalot
+7467,629,8,Dhamotar,DHAMOTAR
+794,629,8,Dhariawad,Dhariawad
+594,629,8,Peepal Khoont,Peepal Khoont
+652,629,8,Pratapgarh,Pratapgarh
+7468,629,8,Suhagpura,Suhagpura
+612,767,8,Deeg,Deeg
+613,767,8,Kaman,Kaman
+614,767,8,Kumher,Kumher
+616,767,8,Nagar Pahari,Nagar Pahari
+7024,767,8,Pahari,PAHARI
+741,768,8,Didwana,Didwana
+743,768,8,Kuchaman,Kuchaman
+744,768,8,Ladnu,Ladnu
+745,768,8,Makrana,Makrana
+6859,768,8,Molasar,MOLASAR
+6854,768,8,Nawa,NAWA
+749,768,8,Parbatsar,Parbatsar
+577,770,8,Kishangarh Bas,Kishangarh Bas
+578,770,8,Kotkasim,Kotkasim
+580,770,8,Mandawar,Mandawar
+586,770,8,Tijara,Tijara
+7458,772,8,Aau,Aau
+722,772,8,Bap,Bap
+6847,772,8,Bapini,Bapini
+6832,772,8,Dechu,Dechu
+7461,772,8,Ghantiyali,Ghantiyali
+6846,772,8,Lohawat,Lohawat
+7452,772,8,Nachana,Nachana
+728,772,8,Phalodi,Phalodi
+7419,774,8,Badnor,Badnor
+762,774,8,Bhim,Bhim
+753,774,8,Jaitaran,Jaitaran
+568,774,8,Jawaja,Jawaja
+571,774,8,Masooda,Masooda
+756,774,8,Raipur,Raipur
+603,775,8,Baltora,Baltora
+605,775,8,Baytoo,Baytoo
+607,775,8,Dhorimanna,Dhorimanna
+6839,775,8,Gira,GIRA
+6842,775,8,Gudhamalani,GUDHAMALANI
+6825,775,8,Kalyanpur,KALYANPUR
+7472,775,8,Panyla Kla,Panyla Kla
+6830,775,8,Patodi,Patodi
+6833,775,8,Samdari,Samdari
+609,775,8,Sindhari,Sindhari
+610,775,8,Siwana,Siwana
+7385,777,8,Jaisamand,Jaisamand
+7113,777,8,Jhallara,झालरा
+6620,777,8,Lasadiya,Lasadiya
+801,777,8,Salumbar,Salumbar
+802,777,8,Sarada,Sarada
+6848,777,8,Semari,SEMARI
+574,782,8,Bansur,Bansur
+575,782,8,Behror,Behror
+691,782,8,Kotputli,Kotputli
+581,782,8,Neemrana,Neemrana
+6821,782,8,Paota,Paota
+696,782,8,Viratnagar,Viratnagar
+7382,86,8,Ajmer Rural,Ajmer Rural
+566,86,8,Arain,Arain
+567,86,8,Bhinay,Bhinay
+569,86,8,Kekri,Kekri
+570,86,8,Kishangarh Silora,Kishangarh Silora
+572,86,8,Pisangan,Pisangan
+6860,86,8,Sarwar,SARWAR
+7384,86,8,Sawar,Sawar
+573,86,8,Srinagar,Srinagar
+789,86,8,Todaraisingh,Todaraisingh
+7397,87,8,Govindgarh,Govindgarh
+576,87,8,Kathumar,Kathumar
+579,87,8,Laxmangarh,Laxmangarh
+7391,87,8,Malkheda,Malkheda
+582,87,8,Rajgarh,Rajgarh
+583,87,8,Ramgarh,Ramgarh
+584,87,8,Reni,Reni
+585,87,8,Thanagazi,Thanagazi
+587,87,8,Umren,Umren
+588,88,8,Anandpuri,Anandpuri
+6827,88,8,Arthuna,ARTHUNA
+589,88,8,Bagidora,Bagidora
+590,88,8,Banswara,Banswara
+7547,88,8,Chhoti Sarwa,छोटी सरवा
+6606,88,8,Chhoti Sarwan,Chhoti Sarwan
+6822,88,8,Gangar Talai,GANGAR TALAI
+7550,88,8,Ganoda,गनोडा
+591,88,8,Garhi,Garhi
+592,88,8,Ghatol,Ghatol
+593,88,8,Kushalgarh,Kushalgarh
+595,88,8,Sajjangarh,Sajjangarh
+6828,88,8,Talwara,TALWARA
+596,89,8,Anta,Anta
+597,89,8,Atru,Atru
+598,89,8,Baran (Full),Baran (Full)
+599,89,8,Chhabra,Chhabra
+600,89,8,Chhipabarod,Chhipabarod
+601,89,8,Kishanganj,Kishanganj
+7401,89,8,Mangrol,Mangrol
+602,89,8,Shahbad,Shahbad
+7474,90,8,Aadel,Aadel
+604,90,8,Barmer,Barmer
+7475,90,8,Barmer Rural,Barmer Rural
+605,90,8,Baytoo,Baytoo
+606,90,8,Chohtan,Chohtan
+6844,90,8,Dhanau,DHANAU
+7473,90,8,Fagliya,Fagliya
+6834,90,8,Gadra Road,Gadra Road
+7472,90,8,Panyla Kla,Panyla Kla
+6843,90,8,Ramsar,RAMSAR
+6840,90,8,Sedwa,SEDWA
+608,90,8,Sheo,Sheo
+611,91,8,Bayana,Bayana
+7404,91,8,Bhusawar,Bhusawar
+615,91,8,Nadbai,Nadbai
+617,91,8,Rupbas,Rupbas
+618,91,8,Sewar,Sewar
+7402,91,8,Uchain,Uchain
+619,91,8,Weir,Weir
+620,92,8,Asind,Asind
+7419,92,8,Badnor,Badnor
+621,92,8,Banera,Banera
+6819,92,8,Bijoliya,Bijoliya
+622,92,8,Hurda,Hurda
+623,92,8,Jahazpur,Jahazpur
+7418,92,8,Kareda,KAREDA
+624,92,8,Kotri,Kotri
+625,92,8,Mandal,Mandal
+626,92,8,Mandalgarh,Mandalgarh
+627,92,8,Raipur,Raipur
+628,92,8,Sahara,Sahara
+629,92,8,Shahpura,Shahpura
+630,92,8,Suwana,Suwana
+7424,93,8,Bajju Khalsa,Bajju Khalsa
+631,93,8,Bikaner,Bikaner
+7551,93,8,Hadan,हदां
+6715,93,8,Khajuwala,Khajuwala
+632,93,8,Kolayat,Kolayat
+633,93,8,Lunkaransar,Lunkaransar
+634,93,8,Nokha,Nokha
+7063,93,8,Panchoo,PANCHOO
+7435,93,8,Poogal,Poogal
+635,93,8,Sri Dungargarh,Sri Dungargarh
+6907,94,8,Bundi,BUNDI
+636,94,8,Hindoli,Hindoli
+637,94,8,Keshoraipatan,Keshoraipatan
+638,94,8,Nainwa,Nainwa
+639,94,8,Talera,Talera
+641,95,8,Bari Sadri,Bari Sadri
+642,95,8,Begun,Begun
+643,95,8,Bhadesar,Bhadesar
+644,95,8,Bhainsrorgarh,Bhainsrorgarh
+645,95,8,Bhopalsagar,Bhopalsagar
+647,95,8,Chittorgarh,CHITTAURGARH
+648,95,8,Dungla,Dungla
+649,95,8,Gangrar,Gangrar
+650,95,8,Kapasan,Kapasan
+651,95,8,Nimbahera,Nimbahera
+653,95,8,Rashmi,Rashmi
+6858,96,8,Bidasar,Bidasar
+654,96,8,Churu,Churu
+655,96,8,Rajgarh,Rajgarh
+656,96,8,Ratangarh,Ratangarh
+657,96,8,Sardarshahar,Sardarshahar
+7555,96,8,Sidhmukh,सिद्धमुख
+658,96,8,Sujangarh,Sujangarh
+659,96,8,Taranagar,Taranagar
+7436,97,8,Baijupada,Baijupada
+660,97,8,Bandikui,Bandikui
+7437,97,8,Baswa,Baswa
+661,97,8,Dausa,Dausa
+662,97,8,Lalsot,Lalsot
+6823,97,8,Lawan,LAWAN
+663,97,8,Mahwa,Mahwa
+7553,97,8,Mandaawar,मण्डावर
+7441,97,8,Nangal Rajawatan,Nangal Rajawatan
+7444,97,8,Ramgarh Pachwara,Ramgarh Pachwara
+7439,97,8,Sikandara,Sikandara
+664,97,8,Sikrai,Sikrai
+665,98,8,Bari,Bari
+666,98,8,Baseri,Baseri
+667,98,8,Dhaulpur,Dhaulpur
+668,98,8,Rajakhera,Rajakhera
+6871,98,8,Saipau,SAIPAU
+7438,98,8,Sarmathura,Sarmathura
+669,99,8,Aspur,Aspur
+670,99,8,Bichiwara,Bichiwara
+6836,99,8,Chikhali,CHIKHALI
+6838,99,8,Dovada,DOVADA
+671,99,8,Dungarpur,Dungarpur
+6837,99,8,Galiyakoat,GALIYAKOAT
+7549,99,8,Gamdi Ahara,गामडी अहाडा
+6826,99,8,Jothari,JHOTHARI
+7554,99,8,Paldeval,पालदेवल
+6835,99,8,Sabla,SABLA
+672,99,8,Sagwara,Sagwara
+673,99,8,Simalwara,Simalwara

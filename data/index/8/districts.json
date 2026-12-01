@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "stateLgd": "8",
+  "generatedAt": "2026-12-01T18:02:57+05:30",
+  "districts": [
+    {
+      "lgd": "86",
+      "nameHi": "Ajmer",
+      "nameEn": "Ajmer",
+      "blockCount": 3,
+      "panchayatCount": 78
+    }
+  ]
+}

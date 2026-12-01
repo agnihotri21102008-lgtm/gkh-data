@@ -1,0 +1,68 @@
+{
+  "startedAt": "2026-12-01T17:59:36+05:30",
+  "finishedAt": "2026-12-01T18:02:57+05:30",
+  "durationSeconds": 201.34,
+  "stateLgd": "8",
+  "blocksAttempted": 3,
+  "blocksSucceeded": 3,
+  "blocksFailed": 0,
+  "panchayatsParsed": 78,
+  "failedUnits": [],
+  "schemaDriftWarnings": [],
+  "lgdUnmatched": [
+    {
+      "level": "panchayat",
+      "blockLgd": "7382",
+      "code": "2721008233",
+      "name": "उटडा"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "7382",
+      "code": "2721006170",
+      "name": "कडैल"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "7382",
+      "code": "2721006164",
+      "name": "खाेरी"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "566",
+      "code": "2721001004",
+      "name": "का‍िश्‍ार"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "566",
+      "code": "2721001029",
+      "name": "लाम्बा"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "566",
+      "code": "2721001012",
+      "name": "सिरोज"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "567",
+      "code": "2721002037",
+      "name": "बडगाॅव"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "567",
+      "code": "2721002038",
+      "name": "बडली"
+    },
+    {
+      "level": "panchayat",
+      "blockLgd": "567",
+      "code": "2721002045",
+      "name": "‍िभ्‍ानाय"
+    }
+  ]
+}

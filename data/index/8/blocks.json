@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "stateLgd": "8",
+  "generatedAt": "2026-12-01T18:02:57+05:30",
+  "blocks": [
+    {
+      "lgd": "7382",
+      "districtLgd": "86",
+      "nameHi": "Ajmer Rural",
+      "nameEn": "Ajmer Rural",
+      "panchayatCount": 37
+    },
+    {
+      "lgd": "566",
+      "districtLgd": "86",
+      "nameHi": "Arain",
+      "nameEn": "Arain",
+      "panchayatCount": 19
+    },
+    {
+      "lgd": "567",
+      "districtLgd": "86",
+      "nameHi": "Bhinay",
+      "nameEn": "Bhinay",
+      "panchayatCount": 22
+    }
+  ]
+}

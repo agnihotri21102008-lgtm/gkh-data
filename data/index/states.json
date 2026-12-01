@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T18:02:57+05:30",
+  "states": [
+    {
+      "lgd": "8",
+      "nameHi": "राजस्थान",
+      "nameEn": "Rajasthan",
+      "districtCount": 1,
+      "blockCount": 3,
+      "panchayatCount": 78
+    }
+  ]
+}
