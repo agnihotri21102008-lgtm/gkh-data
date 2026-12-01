@@ -34,7 +34,10 @@ class PoliteHttpClient:
         max_retries: int = DEFAULT_MAX_RETRIES,
     ) -> None:
         self.session = requests.Session()
-        self.session.headers.update({"User-Agent": USER_AGENT})
+        self.session.headers.update({
+            "User-Agent": USER_AGENT,
+            "Accept-Encoding": "identity",
+        })
         self.rate_limiter = RateLimiter(rate_limit_rps)
         self.robots = RobotsChecker(self.session)
         self.cache = DiskCache() if use_cache else None
