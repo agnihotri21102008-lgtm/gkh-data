@@ -6,7 +6,7 @@ __pycache__/
 .cache/
 scraper/.cache/
 *.egg-info/
-dist/
-build/
+/dist/
+/build/
 .DS_Store
 tmp/
