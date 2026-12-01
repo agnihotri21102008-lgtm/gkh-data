@@ -1,0 +1,61 @@
+metrics:
+  fundsAvailableLakh:
+    unit: lakh
+    type: float
+    vbgramg_label: null
+    nrega_label: null
+  expenditureLakh:
+    unit: lakh
+    type: float
+    vbgramg_label: "Total Exp(Rs. in Lakhs.)"
+    nrega_label: "Total Exp(Rs. in Lakhs.)"
+  wageExpLakh:
+    unit: lakh
+    type: float
+    vbgramg_label: "Wages including (skilled/Semiskilled)(Rs. In Lakhs)"
+    nrega_label: "Wages(Rs. In Lakhs)"
+  materialExpLakh:
+    unit: lakh
+    type: float
+    vbgramg_label: "Material(Rs. In Lakhs)"
+    nrega_label: "Material and skilled Wages(Rs. In Lakhs)"
+  jobCardHouseholds:
+    unit: count
+    type: int
+    vbgramg_label: "Total No. of JobCards issued"
+    nrega_label: "Total No. of JobCards issued"
+  activeWorkers:
+    unit: count
+    type: int
+    vbgramg_label: "Total No. of Active Workers"
+    nrega_label: "Total No. of Active Workers"
+  householdsWorked:
+    unit: count
+    type: int
+    vbgramg_label: "Total Households Worked"
+    nrega_label: "Total Households Worked"
+  persondays:
+    unit: count
+    type: int
+    vbgramg_label: "Persondays of Central Liability so far"
+    nrega_label: "Persondays of Central Liability so far"
+  avgDaysPerHousehold:
+    unit: days
+    type: float
+    vbgramg_label: "Average days of employment provided per Household"
+    nrega_label: "Average days of employment provided per Household"
+  householdsCompletedGuarantee:
+    unit: count
+    type: int
+    vbgramg_label: "Total No. of HHs Completed 125 Days of Wage Employment"
+    nrega_label: "Total No of HHs completed 100 Days of Wage Employment"
+  paymentsOnTimePct:
+    unit: percent
+    type: float
+    vbgramg_label: "% payments gererated within 15 days"
+    nrega_label: "% payments gererated within 15 days"
+  pendingWagesLakh:
+    unit: lakh
+    type: float
+    vbgramg_label: "delayed_payment_amount"
+    nrega_label: null

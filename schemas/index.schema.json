@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gaonkahisaab.in/schemas/index.schema.json",
+  "title": "IndexFiles",
+  "oneOf": [
+    {
+      "title": "StatesIndex",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "generatedAt", "states"],
+      "properties": {
+        "schemaVersion": { "type": "integer", "const": 1 },
+        "generatedAt": { "type": "string" },
+        "states": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["lgd", "nameHi", "nameEn", "districtCount", "blockCount", "panchayatCount"],
+            "properties": {
+              "lgd": { "type": "string" },
+              "nameHi": { "type": "string" },
+              "nameEn": { "type": "string" },
+              "districtCount": { "type": "integer", "minimum": 0 },
+              "blockCount": { "type": "integer", "minimum": 0 },
+              "panchayatCount": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "title": "DistrictsIndex",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "stateLgd", "generatedAt", "districts"],
+      "properties": {
+        "schemaVersion": { "type": "integer", "const": 1 },
+        "stateLgd": { "type": "string" },
+        "generatedAt": { "type": "string" },
+        "districts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["lgd", "nameHi", "nameEn", "blockCount", "panchayatCount"],
+            "properties": {
+              "lgd": { "type": "string" },
+              "nameHi": { "type": "string" },
+              "nameEn": { "type": "string" },
+              "blockCount": { "type": "integer", "minimum": 0 },
+              "panchayatCount": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "title": "BlocksIndex",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "stateLgd", "generatedAt", "blocks"],
+      "properties": {
+        "schemaVersion": { "type": "integer", "const": 1 },
+        "stateLgd": { "type": "string" },
+        "generatedAt": { "type": "string" },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["lgd", "districtLgd", "nameHi", "nameEn", "panchayatCount"],
+            "properties": {
+              "lgd": { "type": "string" },
+              "districtLgd": { "type": "string" },
+              "nameHi": { "type": "string" },
+              "nameEn": { "type": "string" },
+              "panchayatCount": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "title": "SearchIndex",
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "prefixItems": [
+          { "type": "string" },
+          { "type": "string" },
+          { "type": "string" },
+          { "type": "string" }
+        ]
+      }
+    },
+    {
+      "title": "FreshnessIndex",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "generatedAt", "blocks"],
+      "properties": {
+        "schemaVersion": { "type": "integer", "const": 1 },
+        "generatedAt": { "type": "string" },
+        "blocks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["stateLgd", "districtLgd", "updatedAt", "asOf", "panchayatCount"],
+            "properties": {
+              "stateLgd": { "type": "string" },
+              "districtLgd": { "type": "string" },
+              "updatedAt": { "type": "string" },
+              "asOf": { "type": "string" },
+              "panchayatCount": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+name: Notify gkh-web
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger gkh-web rebuild
+        if: ${{ secrets.GKH_WEB_DISPATCH_TOKEN != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GKH_WEB_DISPATCH_TOKEN }}
+        run: |
+          gh api repos/agnihotri21102008-lgtm/gkh-web/dispatches -f event_type=data-updated

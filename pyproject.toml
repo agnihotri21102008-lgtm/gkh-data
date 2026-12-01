@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gkh-data"
+version = "0.1.0"
+description = "Data pipeline and LGD-indexed JSON shards for Gaon Ka Hisaab"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.12.3",
+    "lxml>=5.2.0",
+    "jsonschema>=4.23.0",
+    "pydantic>=2.8.0",
+    "pyyaml>=6.0.2",
+    "requests>=2.32.3",
+    "duckdb>=1.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
