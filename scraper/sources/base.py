@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from typing import Iterable
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 import logging
 import re
 
@@ -85,12 +85,19 @@ def build_post_payload(
     hiddens, selects = extract_form_state(html)
     payload = dict(hiddens)
     for name, opts in selects.items():
-        chosen = next((v for v, _, sel in opts if sel), opts[0][0] if opts else "")
+        if not opts:
+            continue
+        chosen = next((v for v, _, sel in opts if sel), opts[0][0])
         payload[name] = chosen
     payload["__EVENTTARGET"] = event_target
     payload["__EVENTARGUMENT"] = ""
     payload.update(overrides)
     return payload
+
+
+def _origin_headers(url: str) -> dict[str, str]:
+    p = urlparse(url)
+    return {"Referer": url, "Origin": f"{p.scheme}://{p.netloc}"}
 
 
 def postback(
@@ -105,7 +112,7 @@ def postback(
     if extra:
         overrides.update(extra)
     payload = build_post_payload(html, target, overrides)
-    return client.post(url, payload, headers={"Referer": url})
+    return client.post(url, payload, headers=_origin_headers(url))
 
 
 def options_for(html: str, select_name: str) -> list[PortalUnit]:
@@ -152,7 +159,7 @@ def fetch_panchayat_iframe_html(
     resp_html = client.post(
         config.at_a_glance_url,
         payload,
-        headers={"Referer": config.at_a_glance_url},
+        headers=_origin_headers(config.at_a_glance_url),
     )
     iframe_url = extract_iframe_url(resp_html, config.at_a_glance_url)
 
@@ -170,7 +177,7 @@ def fetch_panchayat_iframe_html(
         resp_html = client.post(
             config.at_a_glance_url,
             payload2,
-            headers={"Referer": config.at_a_glance_url},
+            headers=_origin_headers(config.at_a_glance_url),
         )
         iframe_url = extract_iframe_url(resp_html, config.at_a_glance_url)
 
