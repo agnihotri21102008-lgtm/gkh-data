@@ -51,7 +51,7 @@ def fetch_delayed_payment_by_block(
         st_norm = normalise_for_match(state_name)
         home_url = next(
             (
-                urljoin(STATE_SRE_URL, str(a["href"]))
+                urljoin(STATE_SRE_URL, str(a["href"])).replace("http://vbgramgrep.dord.gov.in", "https://vbgramgrep.dord.gov.in")
                 for a in sre_soup.select("a[href]")
                 if "homestciti.aspx" in str(a["href"]).lower()
                 and normalise_for_match(a.get_text()) == st_norm

@@ -23,7 +23,7 @@ from scraper.models.metrics import MetricsSet, MetricValue
 from scraper.models.shard import BlockShard, PanchayatEntry, PeriodEntry, SourceIds, YearEntry
 from scraper.normalise.era_split import period_for_source
 from scraper.normalise.metric_state import evaluate_metric_state
-from scraper.normalise.names import clean_display_name, is_devanagari, normalise_for_match
+from scraper.normalise.names import clean_display_name, is_devanagari, normalise_for_match, phonetic_key
 from scraper.sources.base import ParsedReport
 
 logger = logging.getLogger("gkh.build.block_shards")
@@ -109,6 +109,10 @@ def resolve_block(maps: LgdMaps, district_lgd: str, portal_code: str, portal_nam
     for b in candidates:
         if normalise_for_match(b.name_en, strip_suffixes=True) == want:
             return b
+    want_ph = phonetic_key(portal_name)
+    for b in candidates:
+        if phonetic_key(b.name_en) == want_ph:
+            return b
     return _best_fuzzy(want, candidates, lambda b: b.name_en)
 
 
@@ -130,12 +134,24 @@ def resolve_panchayat(
         for p in candidates:
             if normalise_for_match(p.name_hi) == want:
                 return p
-        return _best_fuzzy(want, candidates, lambda p: p.name_hi, threshold=0.82)
+        hit = _best_fuzzy(want, candidates, lambda p: p.name_hi, threshold=0.84)
+        if hit:
+            return hit
+        # Fall back to phonetic transliteration against English LGD names
+        want_ph = phonetic_key(portal_name)
+        for p in candidates:
+            if phonetic_key(p.name_en) == want_ph:
+                return p
+        return _best_fuzzy(want_ph, candidates, lambda p: phonetic_key(p.name_en), threshold=0.78)
 
     for p in candidates:
         if normalise_for_match(p.name_en, strip_suffixes=True) == want:
             return p
-    return _best_fuzzy(want, candidates, lambda p: p.name_en, threshold=0.84)
+    want_ph = phonetic_key(portal_name)
+    for p in candidates:
+        if phonetic_key(p.name_en) == want_ph:
+            return p
+    return _best_fuzzy(want, candidates, lambda p: p.name_en, threshold=0.82)
 
 
 def _best_fuzzy(want: str, items: list[Any], key_fn: Any, threshold: float = 0.86) -> Any | None:

@@ -5,4 +5,12 @@ state,31,UTTAR PRADESH,9,Uttar Pradesh state code mapping
 state,05,BIHAR,10,Bihar state code mapping
 district,2721,AJMER,86,Ajmer district
 block,2721010,AJMER RURAL,7382,Ajmer Rural block
+block,2721001,ARAI,566,Arain block
+block,2721002,BHINAY,567,Bhinay block
+block,2721004,KEKRI,569,Kekri block
+block,2721006,PEESANGAN,572,Pisangan block
+block,2721009,Sarwad,6860,Sarwar block
+block,2721008,SHREENAGAR,573,Srinagar block
+block,2721007,SILORA,570,Kishangarh Silora block
+block,2721003,JAWAJA,568,Jawaja block (Beawar LGD)
 panchayat,2721006213,Banseli,293961,Banseli Gram Panchayat
